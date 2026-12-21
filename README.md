@@ -6,7 +6,8 @@ The Electric Vehicle Market Performance & Insights project analyzes the growing 
 
 ## Dashboard Preview
 
-![EV Market Analysis Dashboard](EV_Dashboard.png)
+
+![EV Market Analysis Dashboard](./Dashboard.png)
 
 ## Key Analysis Areas
 

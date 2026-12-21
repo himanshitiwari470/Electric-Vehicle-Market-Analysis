@@ -9,6 +9,11 @@ The Electric Vehicle Market Performance & Insights project analyzes the growing 
 
 ![EV Market Analysis Dashboard](./Dashboard.png)
 
+## Tableau Story Preview
+
+The Tableau Story presents a step-by-step analysis of the electric vehicle market through seven story points, covering market overview, manufacturer sales, battery performance, battery capacity, driving range, customer satisfaction, and global EV manufacturing.
+![Tableau Story Preview](story.png)
+
 ## Key Analysis Areas
 
 - Top 10 EV Manufacturers by Sales
